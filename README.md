@@ -135,3 +135,13 @@ JobAgent-AI/
 ## License
 
 MIT
+
+## Privacy and configuration
+
+Use a local environment file for API credentials.
+
+Do not commit API keys, personal profiles, application histories or local database files.
+
+Review the information submitted to external AI services before generating personalized content.
+
+Generated cover letters should be reviewed and validated by the user before submission.
